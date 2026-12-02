@@ -1,6 +1,6 @@
 {
-    "versionCode": 28,
-    "versionName": "3.7",
-    "apkUrl": "https://github.com/mina-26-ata/RM_BORDA_Updates/releases/download/v3.7/RM_BORDA.apk",
-    "notes": "تحديث v3.7: إصلاح ملفات الفيرموير المدمجة (merged.bin) لبوردتي ESP32 DIP-30 Type-C وESP32-S3 Super Mini لإتمام التوصيف بدون أخطاء."
+    "versionCode": 29,
+    "versionName": "3.8",
+    "apkUrl": "https://github.com/mina-26-ata/RM_BORDA_Updates/releases/download/v3.8/RM_BORDA.apk",
+    "notes": "تحديث v3.8: إعادة بناء صورة ESP32 DIP-30 Type-C المدمجة بجدول أقسام 3MB (huge_app) مطابق لحجم التطبيق لتعمل وتُقلع بنجاح 100%."
 }
