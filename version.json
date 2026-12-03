@@ -1,6 +1,6 @@
 {
-    "versionCode": 32,
-    "versionName": "3.11",
-    "apkUrl": "https://github.com/mina-26-ata/RM_BORDA_Updates/releases/download/v3.11/RM_BORDA.apk",
-    "notes": "تحديث v3.11: إصلاح إعدادات شبكة 192.168.4.1 وإضافة Captive Portal (1.5.22-ota) لفتح صفحة التحكم تلقائياً على ESP32 DIP-30 وباقي البوردات."
+    "versionCode": 33,
+    "versionName": "3.12",
+    "apkUrl": "https://github.com/mina-26-ata/RM_BORDA_Updates/releases/download/v3.12/RM_BORDA.apk",
+    "notes": "تحديث v3.12: إصلاح تعارض البلوتوث والواي فاي على ESP32 DIP-30 Type-C (1.5.23-ota) لإتمام الاتصال السريع والمستقر بالبلوتوث و192.168.4.1."
 }
