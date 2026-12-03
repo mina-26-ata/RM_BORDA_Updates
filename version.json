@@ -1,6 +1,6 @@
 {
-    "versionCode": 34,
-    "versionName": "3.13",
-    "apkUrl": "https://github.com/mina-26-ata/RM_BORDA_Updates/releases/download/v3.13/RM_BORDA.apk",
-    "notes": "تحديث v3.13: استرجاع مواصفات v3.10 المستقرة للواي فاي والبلوتوث على ESP32 DIP-30 (1.5.24-ota) مع تحسين خادم الويب لفتح http://192.168.4.1 بسلاسة."
+    "versionCode": 35,
+    "versionName": "3.14",
+    "apkUrl": "https://github.com/mina-26-ata/RM_BORDA_Updates/releases/download/v3.14/RM_BORDA.apk",
+    "notes": "تحديث v3.14: إصلاح جذري لعدم تحميل ملفات التصميم والجافاسكربت في صفحة 192.168.4.1 (تقليل استهلاك الرام + إرسال مجزأ مقاوم لـ ENOMEM) وإصلاح اتصال البلوتوث على ESP32 DIP-30 (إزالة تضارب requestConnParams واستخدام MTU الكامل في الردود — فيرموير 1.5.25-ota) مع الحفاظ الكامل على استقرار الواي فاي."
 }
