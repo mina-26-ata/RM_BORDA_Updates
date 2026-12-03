@@ -1,6 +1,6 @@
 {
-    "versionCode": 31,
-    "versionName": "3.10",
-    "apkUrl": "https://github.com/mina-26-ata/RM_BORDA_Updates/releases/download/v3.10/RM_BORDA.apk",
-    "notes": "تحديث v3.10: إصلاح توافق الواي فاي والبلوتوث على ESP32 DIP-30 Type-C (1.5.21-ota) لحل مشكلة رفض كلمة مرور الواي فاي عند الاتصال."
+    "versionCode": 32,
+    "versionName": "3.11",
+    "apkUrl": "https://github.com/mina-26-ata/RM_BORDA_Updates/releases/download/v3.11/RM_BORDA.apk",
+    "notes": "تحديث v3.11: إصلاح إعدادات شبكة 192.168.4.1 وإضافة Captive Portal (1.5.22-ota) لفتح صفحة التحكم تلقائياً على ESP32 DIP-30 وباقي البوردات."
 }
